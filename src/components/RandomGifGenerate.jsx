@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import axios from 'axios';
-import Spinner from "./spinner";
+import Spinner from "./Spinner";
 
 function RandomGifGenerate(){
     const [gif,setGif]=useState('');

@@ -1,7 +1,7 @@
 import React from "react";
 import { useState,useEffect} from "react";
 import axios from "axios";
-import Spinner from "./spinner";
+import Spinner from "./Spinner";
 
 function TagGifGenerate(){
     const [tag,setTag]=useState('tom');
@@ -11,7 +11,6 @@ function TagGifGenerate(){
     const API_key=import.meta.env.VITE_GIPHY_API_KEY;
 
     const randomOffset = Math.floor(Math.random() * 50);  
-
     
     
     async function fetchData(){

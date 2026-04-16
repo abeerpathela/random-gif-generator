@@ -1,16 +1,70 @@
-# React + Vite
+# Random GIF Generator 🎲
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Random GIF Generator is a React-based web application that fetches and displays random GIFs using an external API. It demonstrates API integration, React hooks, and dynamic UI updates.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- 🎲 Generate random GIFs  
+- 🔄 Fetch new GIFs on button click  
+- ⚛️ Built with React and hooks  
+- ⚡ Fast and responsive UI  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📚 Concepts Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React Components  
+- useState & useEffect Hooks  
+- API Fetching (Fetch / Axios)  
+- Asynchronous JavaScript  
+- Event Handling  
+
+---
+
+## 🎯 Purpose
+
+- Practice React development  
+- Understand API integration in React  
+- Build dynamic and interactive UI  
+
+---
+
+## 🛠️ Tech Stack
+
+- React.js  
+- JavaScript  
+- HTML  
+- CSS  
+- GIF API (e.g., Giphy API)  
+
+---
+
+## 📌 Usage
+
+You can:
+- Generate random GIFs for fun 🎉  
+- Learn how React handles API calls  
+- Use this as a beginner React project reference  
+
+---
+
+## 🚀 Future Improvements
+
+- Add search functionality 🔍  
+- Save favorite GIFs ❤️  
+- Add categories/tags  
+- Improve UI/UX  
+
+---
+
+## ⭐ Contribution
+
+This is a personal learning project, but suggestions and improvements are welcome!
+
+---
+
+## 📄 License
+
+This project is for educational purposes.
